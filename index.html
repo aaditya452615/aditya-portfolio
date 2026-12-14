@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Vikas Nimbalkar | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--muted:#aab6cc;--text:#f4f7ff;--blue:#60a5fa;--cyan:#67e8f9;--line:#27344d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#182b4a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:1px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}
+.hero{padding:90px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center}
+.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.06;margin:14px 0 18px;letter-spacing:-2px}
+h1 span{color:var(--blue)}.lead{font-size:19px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{padding:11px 18px;border-radius:9px;background:var(--blue);color:#07101f;font-weight:800}.btn.alt{background:transparent;border:1px solid #536783;color:var(--text)}
+.hero-card,.card{background:linear-gradient(145deg,#17233b,#10182a);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 18px 50px #0003}
+.initials{width:104px;height:104px;border-radius:26px;background:linear-gradient(135deg,#2563eb,#22d3ee);display:grid;place-items:center;font-size:38px;font-weight:900;color:#07101f;margin-bottom:18px}
+.hero-card h3{margin:0 0 5px}.muted{color:var(--muted)}section{padding:48px 0}h2{font-size:30px;margin:0 0 22px;letter-spacing:-.6px}.sub{color:var(--muted);margin-top:-14px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.three{grid-template-columns:repeat(3,1fr)}
+.card h3{margin:0 0 8px;color:#eaf2ff}.card p{margin:0;color:var(--muted)}.tagrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.tag{border:1px solid #334663;background:#18253b;color:#cfe5ff;border-radius:999px;padding:6px 11px;font-size:13px}
+.timeline{border-left:2px solid #365477;padding-left:22px}.timeline .card{margin-bottom:16px;position:relative}.timeline .card:before{content:"";position:absolute;left:-30px;top:27px;width:12px;height:12px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 5px #1b3854}
+ul{color:var(--muted);padding-left:20px;margin:10px 0 0}li{margin:5px 0}.contact{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted)}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}
+.note{font-size:12px;color:#91a3bd;margin-top:14px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:58px 0}.navlinks{gap:10px;flex-wrap:wrap;justify-content:flex-end}.grid,.three{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">ADITYA<span>.</span></div><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+  <div><div class="eyebrow">MSc Computer Science · Aspiring IT Professional</div>
+    <h1>Hi, I'm <span>Aditya</span><br>Vikas Nimbalkar.</h1>
+    <p class="lead">A computer science postgraduate student building a strong foundation in SQL, databases and data engineering. Curious, consistent and eager to turn technical learning into practical solutions.</p>
+    <div class="actions"><a class="btn" href="#projects">Explore My Work</a><a class="btn alt" href="#contact">Get In Touch</a></div>
+  </div>
+  <aside class="hero-card"><div class="initials">AN</div><h3>Career Focus</h3><p class="muted">SQL · Database Concepts · Data Engineering</p><div class="tagrow"><span class="tag">Problem Solving</span><span class="tag">Continuous Learning</span><span class="tag">Teamwork</span></div></aside>
+</header>
+
+<section id="about"><div class="eyebrow">Introduction</div><h2>About Me</h2><div class="card"><p>I am an MSc Computer Science final-year student at Sinhgad College of Science, Pune, with an undergraduate background in Bachelor of Computer Science (BCS). I am currently strengthening my technical skills through hands-on SQL practice and learning core data engineering concepts such as ETL, OLTP and OLAP. I enjoy understanding how data is stored, connected and transformed, and I am looking for opportunities to learn, contribute and grow in the IT industry.</p></div></section>
+
+<section id="skills"><div class="eyebrow">What I’m Learning</div><h2>Technical Skills</h2><div class="grid three">
+<div class="card"><h3>SQL & Databases</h3><p>Writing queries, filtering, grouping, joins and working with relational data.</p><div class="tagrow"><span class="tag">SQL</span><span class="tag">SSMS</span><span class="tag">Joins</span><span class="tag">GROUP BY</span><span class="tag">Subqueries</span></div></div>
+<div class="card"><h3>Data Engineering</h3><p>Building foundational knowledge of data movement and analytical systems.</p><div class="tagrow"><span class="tag">ETL Concepts</span><span class="tag">OLTP</span><span class="tag">OLAP</span><span class="tag">Data Warehousing Basics</span></div></div>
+<div class="card"><h3>Core Strengths</h3><p>Approaching problems step by step and developing skills through practice.</p><div class="tagrow"><span class="tag">Analytical Thinking</span><span class="tag">Learning Agility</span><span class="tag">Communication</span></div></div>
+</div><p class="note">Skill levels are intentionally not rated. Add tools and technologies as you gain hands-on experience.</p></section>
+
+<section id="projects"><div class="eyebrow">Practice & Learning</div><h2>Projects & Practical Work</h2><div class="grid">
+<div class="card"><h3>Employee Database Query Practice</h3><p>SQL practice using employee and department-style relational tables to retrieve and analyse records.</p><ul><li>Used filtering, sorting and aggregate functions.</li><li>Practised INNER JOIN and OUTER JOIN concepts.</li><li>Explored GROUP BY, HAVING and subqueries.</li></ul><div class="tagrow"><span class="tag">SQL</span><span class="tag">SSMS</span><span class="tag">Relational Databases</span></div></div>
+<div class="card"><h3>Project Assignment Analysis</h3><p>Practised combining employee and project data to understand project assignments.</p><ul><li>Connected related tables using key columns.</li><li>Used LEFT JOIN to retain employees without a matching project.</li><li>Grouped project names and counted assigned employees.</li></ul><div class="tagrow"><span class="tag">SQL Joins</span><span class="tag">COUNT</span><span class="tag">Data Analysis</span></div></div>
+</div><p class="note">These are learning/practice exercises, not claimed commercial deployments. Replace or expand them with completed academic or personal projects.</p></section>
+
+<section id="education"><div class="eyebrow">Academic Background</div><h2>Education</h2><div class="timeline">
+<div class="card"><h3>Master of Science in Computer Science (MSc CS)</h3><p>Sinhgad College of Science, Pune · Final Year</p></div>
+<div class="card"><h3>Bachelor of Computer Science (BCS)</h3><p>Undergraduate degree</p></div>
+</div></section>
+
+<section id="career"><div class="eyebrow">Career Objective</div><h2>What I'm Looking For</h2><div class="card"><p>Entry-level opportunities and internships in IT where I can apply my computer science foundation, strengthen my SQL and database skills, gain practical exposure to data engineering, and contribute while learning from an experienced team.</p></div></section>
+
+<section id="contact"><div class="eyebrow">Let's Connect</div><h2>Contact</h2><div class="card"><p class="muted">I’m open to entry-level opportunities, internships and professional connections.</p><div class="contact" style="margin-top:16px"><span>Email: <strong><a href="mailto:aadityanimbalkar001@gmail.com">aadityanimbalkar001@gmail.com</a></strong></span><span>Phone: <strong><a href="tel:+917020404475">+91 7020404475</a></strong></span></div><p class="note">Email and phone details are ready to use.</p></div></section>
+<footer>© 2026 Aditya Vikas Nimbalkar · Portfolio</footer>
+</div>
+</body></html>
